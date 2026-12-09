@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kester Lance Dayon | BSIT Student, Roxas City</title>
+  <meta name="description" content="Portfolio of Kester Lance B. Dayon, a BSIT student from Roxas City, Capiz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { ink: '#0F1923', panel: '#17232F', bone: '#ECE8E1', val: '#FF4655', sea: '#2A7F86' },
+        fontFamily: { display: ['"Chakra Petch"', 'sans-serif'], body: ['"IBM Plex Sans"', 'sans-serif'] }
+      } }
+    }
+  </script>
+</head>
+<body class="bg-ink text-bone font-body antialiased overflow-x-hidden">
+
+  <header class="sticky top-0 z-20 border-b border-bone/10 bg-ink/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-5 py-3">
+      <a href="#home" class="font-display text-lg font-bold">AlterKSTR<span class="text-val">'O'</span></a>
+      <nav aria-label="Main" class="flex gap-5 overflow-x-auto text-sm text-bone/80">
+        <a class="hover:text-val" href="#video">Intro</a>
+        <a class="hover:text-val" href="#about">About</a>
+        <a class="hover:text-val" href="#skills">Skills</a>
+        <a class="hover:text-val" href="#projects">Projects</a>
+        <a class="hover:text-val" href="#contact">Contact</a>
+        <a class="hover:text-val" href="#exhibit">Exhibit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO (si Gagamboy) -->
+    <section id="home" class="grid-bg">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-[1.3fr_1fr] md:py-24">
+        <div>
+          <p class="mb-4 flex items-center gap-2 text-sm text-bone/70">
+            <span class="status-dot inline-block h-2.5 w-2.5 rounded-full bg-val"></span>
+            Roxas City, Capiz
+          </p>
+          <h1 class="font-display text-5xl font-bold leading-[1.05] sm:text-6xl lg:text-7xl">Kester Lance B. Dayon</h1>
+          <p class="mt-6 max-w-xl text-lg text-bone/80">I'm Kester Lance Dayon, an aspiring IT Student who enjoys exploring technology, learning new skills, and turning simple ideas into useful projects. I'm still learning, but every project helps me become better at what I do.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" class="cut-sm bg-val px-6 py-3 font-display font-semibold text-ink hover:bg-bone">See my projects</a>
+            <a href="#contact" class="cut-sm border border-bone/30 px-6 py-3 font-display font-semibold hover:border-val hover:text-val">Contact me</a>
+          </div>
+        </div>
+        <figure class="cut mx-auto w-full max-w-sm bg-panel p-2">
+          <img src="Images/Profile.jpeg" alt="Portrait of Kester Lance Dayon in neat attire against a plain background" class="aspect-[4/5] w-full object-cover" width="640" height="800">
+        </figure>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section id="video" class="border-t border-bone/10 bg-panel/40">
+      <div class="mx-auto max-w-4xl px-5 py-16">
+        <h2 class="font-display text-3xl font-bold sm:text-4xl">Hi, here's me in short video</h2>
+        <p class="mt-3 text-bone/70">A quick hello from Me.</p>
+        <video class="cut mt-8 aspect-video w-full bg-ink" controls preload="metadata" poster="Images/Thumbnail.jpeg">
+          <source src="Video/Myself.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <!-- ABOUT MEEEEEEEEEEE -->
+    <section id="about" class="border-t border-bone/10">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[1fr_1.4fr]">
+        <div>
+          <h2 class="font-display text-3xl font-bold sm:text-4xl">About me</h2>
+          <figure class="cut mt-6 bg-panel p-2">
+            <img src="Images/Pueblo.jpeg" alt="Pueblo, Roxas City, my favorite place" class="aspect-[4/3] w-full object-cover" width="800" height="600">
+            <figcaption class="px-2 py-2 text-sm text-bone/60">Pueblo, Roxas City. My favorite place somewhere in the hills we climbed I don't know what is the name.</figcaption>
+          </figure>
+        </div>
+        <div class="space-y-5 text-lg leading-relaxed text-bone/85">
+          <p>I'm from Roxas City, Capiz. I got into tech because I have always been curious about computers and how technology works.</p>
+          <p>As an IT student, I want to learn how to create programs, websites, and systems that can help people in their daily lives. I also enjoy exploring new technologies and improving my problem-solving skills.</p>
+          <p>Technology keeps growing, and I want to be part of that growth. My goal is to become a skilled IT professional and build something useful.</p>
+          <p class="border-l-2 border-val pl-4">I also enjoy playing Valorant during my free time, and Raze is my main agent. I like her aggressive playstyle, explosive abilities, and the way she can turn a round around with the right timing. For me, gaming is a fun way to relax, challenge myself, and enjoy time with friends.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS MWEHEHEHHEHE -->
+    <section id="skills" class="border-t border-bone/10 bg-panel/40">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <h2 class="font-display text-3xl font-bold sm:text-4xl">Skills and tools</h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="cut-sm bg-ink p-5"><h3 class="font-display text-lg font-semibold text-val">Front-end</h3><ul class="mt-3 space-y-1 text-bone/80"><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>Google Fonts</li></ul></div>
+          <div class="cut-sm bg-ink p-5"><h3 class="font-display text-lg font-semibold text-val">Programming</h3><ul class="mt-3 space-y-1 text-bone/80"><li>Python</li><li>Programiz</li></ul></div>
+          <div class="cut-sm bg-ink p-5"><h3 class="font-display text-lg font-semibold text-val">Design and planning</h3><ul class="mt-3 space-y-1 text-bone/80"><li>Figma</li><li>UI design</li><li>Project management</li><li>ChatGPT</li></ul></div>
+          <div class="cut-sm bg-ink p-5"><h3 class="font-display text-lg font-semibold text-val">Data</h3><ul class="mt-3 space-y-1 text-bone/80"><li>Microsoft Access</li><li>Database design</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (Mga Accomplishment) -->
+    <section id="projects" class="border-t border-bone/10">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <h2 class="font-display text-3xl font-bold sm:text-4xl">Projects</h2>
+        <div class="mt-8 grid gap-6 md:grid-cols-2">
+
+          <article class="cut flex flex-col bg-panel">
+            <img src="Images/Business_Card_Website.jpeg" alt="Screenshot of my personal business card website" class="aspect-video w-full object-cover" width="800" height="450" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-display text-xl font-semibold">Personal Business Card Website</h3>
+              <p class="mt-2 text-bone/75">A simple website that introduces myself and my interests.</p>
+              <dl class="mt-4 space-y-1 text-sm"><div><dt class="inline text-bone/50">Role: </dt><dd class="inline">Web Designer / Front-End Developer</dd></div><div><dt class="inline text-bone/50">Tools: </dt><dd class="inline text-sea">HTML, CSS, Google Fonts</dd></div></dl>
+            </div>
+          </article>
+
+          <article class="cut flex flex-col bg-panel">
+            <img src="Images/Hand_Tracker.jpeg" alt="Screenshot of the Handtrack Draw Python program" class="aspect-video w-full object-cover" width="800" height="450" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-display text-xl font-semibold">Handtrack Draw</h3>
+              <p class="mt-2 text-bone/75">A Python program that tracks hand movements through the camera so you can draw on screen.</p>
+              <dl class="mt-4 space-y-1 text-sm"><div><dt class="inline text-bone/50">Role: </dt><dd class="inline">Python Programmer</dd></div><div><dt class="inline text-bone/50">Tools: </dt><dd class="inline text-sea">Python</dd></div></dl>
+            </div>
+          </article>
+
+          <article class="cut flex flex-col bg-panel">
+            <img src="Images/IT_Campus.jpeg" alt="Figma screens of the CampusCare IT support prototype" class="aspect-video w-full object-cover" width="800" height="450" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-display text-xl font-semibold">CampusCare: Smart Campus IT Support System</h3>
+              <p class="mt-2 text-bone/75">A system prototype where students can report IT problems and track their concerns.</p>
+              <dl class="mt-4 space-y-1 text-sm"><div><dt class="inline text-bone/50">Role: </dt><dd class="inline">Project Manager / UI Designer</dd></div><div><dt class="inline text-bone/50">Tools: </dt><dd class="inline text-sea">Figma, ChatGPT</dd></div></dl>
+              <details class="mt-4 border-t border-bone/10 pt-4 text-bone/80">
+                <summary class="cursor-pointer font-display font-semibold text-val">The story behind it</summary>
+                <p class="mt-3 leading-relaxed">CampusCare was one of the projects where I got to experience being a project leader. Our goal was to create a smart campus IT support system that would make it easier for students to report technical problems. I helped organize the team's tasks, plan the user interface, and decide how each screen should connect, from login and email verification to the student home page. We used Figma to create our prototype and ChatGPT to help us develop ideas. This project taught me that building a system is not just about designing screens; it's also about teamwork, planning, and understanding what users actually need.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="cut flex flex-col bg-panel">
+            <img src="Images/Information_System.jpeg" alt="Screenshot of the Patient Information System in Microsoft Access" class="aspect-video w-full object-cover" width="800" height="450" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-display text-xl font-semibold">Patient Information System</h3>
+              <p class="mt-2 text-bone/75">A Microsoft Access database for storing and organizing patient information.</p>
+              <dl class="mt-4 space-y-1 text-sm"><div><dt class="inline text-bone/50">Role: </dt><dd class="inline">Database Designer</dd></div><div><dt class="inline text-bone/50">Tools: </dt><dd class="inline text-sea">Microsoft Access</dd></div></dl>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT KOOOO (Wala ko ka bebetime hayssss)-->
+    <section id="contact" class="border-t border-bone/10 bg-panel/40">
+    <div class="mx-auto max-w-6xl px-5 py-16">
+      <h2 class="font-display text-3xl font-bold sm:text-4xl">Let's build something useful</h2>
+      <p class="mt-3 max-w-xl text-bone/75">Message me about a project, a class group, game valorant or bebetime joke lang.</p>
+      <ul class="mt-8 flex flex-wrap gap-3">
+        <!-- RIYALLLL LINKSS-->
+        <li><a class="cut-sm block bg-val px-6 py-3 font-display font-semibold text-ink hover:bg-bone" href="mailto:kesterdayon@gmail.com">kesterdayon@gmail.com</a></li>
+        <li><a class="cut-sm block border border-bone/30 px-6 py-3 font-display font-semibold hover:border-val hover:text-val" href="https://github.com/kesterdayon-Scy">GitHub</a></li>
+        <li><a class="cut-sm block border border-bone/30 px-6 py-3 font-display font-semibold hover:border-val hover:text-val" href="https://www.facebook.com/kesterlance.dayon/">Facebook</a></li>
+      </ul>
+    </div>
+    </section>
+
+    <!-- EXHIBIT VISIT (last section) -->
+    <section id="exhibit" class="border-t border-bone/10">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <h2 class="font-display text-3xl font-bold sm:text-4xl">Exhibit visit</h2>
+        <p class="mt-3 text-bone/70">Proof that I was there.</p>
+
+        <div class="mt-8 grid gap-6 md:grid-cols-2">
+          <!-- Pictures sa Exhibit -->
+          <figure class="cut flex flex-col bg-panel p-2 md:row-span-2">
+            <img src="Images/Groupmates.jpeg" alt="Kester taking a selfie with classmates at the exhibit" class="aspect-[3/4] w-full flex-1 object-cover" width="900" height="1200" loading="lazy">
+            <figcaption class="px-2 py-3 text-sm text-bone/70">Me and my friends at the exhibit.</figcaption>
+          </figure>
+          <figure class="cut bg-panel p-2">
+            <img src="Images/TestinGames2.jpeg" alt="A fighting game on a laptop controlled by face expressions and hand gestures" class="aspect-[4/3] w-full object-cover" width="1200" height="900" loading="lazy">
+            <figcaption class="px-2 py-3 text-sm text-bone/70">A fighting game played with face expressions and hand gestures.</figcaption>
+          </figure>
+          <figure class="cut bg-panel p-2">
+            <img src="Images/TestingGames.jpeg" alt="Trying a Pac-Man style game at the Booleans booth, next to their printed flyers" class="aspect-[4/3] w-full object-cover" width="1200" height="900" loading="lazy">
+            <figcaption class="px-2 py-3 text-sm text-bone/70">Trying the Pac-Man game at the Booleans booth.</figcaption>
+          </figure>
+        </div>
+
+        <div class="mt-10 max-w-3xl space-y-4 text-lg leading-relaxed text-bone/85">
+          <p>Visiting the exhibit showed me how far a simple idea can go when it is built with creativity.
+          My favorite project was the Booleans' arcade, where you scan a QR code to unlock a game and then play it with your face and hands. 
+          I enjoyed it the most because it was entertaining, and it also gets you moving instead of just sitting at a keyboard. I tried their Pac-Man game, and it was fun to play a game controlled by my body rather than buttons. 
+          It also reminded me of my own Handtrack Draw project, since both use a camera to track movement. When I reach 3rd year, I would like to build something that involves exercising, 
+          like a game or app that gets people moving while they have fun. 
+          I want to make technology that is useful and good for people's health too.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
